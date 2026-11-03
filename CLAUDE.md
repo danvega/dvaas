@@ -12,6 +12,7 @@ dvaas (Dan Vega as a Service) — a Spring Boot MCP server built with Spring AI,
 - Build: `./mvnw clean compile`
 - Test: `./mvnw test`
 - Run: `./mvnw spring-boot:run` (requires `ANTHROPIC_API_KEY`, `YOUTUBE_API_KEY`, `YOUTUBE_CHANNEL_ID` env vars)
+- Deploy: Railway project `dvaas` builds the `Dockerfile` (settings in `railway.json`). A push to `master` deploys to https://mcp.danvega.dev/mcp
 
 ## Structure
 

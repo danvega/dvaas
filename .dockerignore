@@ -1,0 +1,6 @@
+# Nothing goes to the Docker build unless it's named here.
+*
+!mvnw
+!.mvn/
+!pom.xml
+!src/main/
